@@ -1,0 +1,10 @@
+heroTitle: "{servico} em {cidade} - {estado}"
+heroSubtitle: Aluguel de {servico} em {cidade} e região. Carretinhas e reboques.
+pageContent: Procurando {servico} em {cidade}? A {empresa} oferece carretinhas para locação. Transporte de motos, carros e cargas. Atuamos em {cidade} e região.
+benefits:
+  - Retirada em {cidade}
+  - Orçamento gratuito
+  - Documentação em dia
+  - Diária ou mensal
+metaTitle: "{servico} em {cidade} | {empresa}"
+metaDescription: Aluguel de {servico} em {cidade}. A {empresa} - transporte quando precisa. Ligue!

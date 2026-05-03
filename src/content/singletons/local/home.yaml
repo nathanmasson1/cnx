@@ -1,0 +1,47 @@
+companyName: Minha Empresa
+companyPhone: ""
+companyWhatsapp: ""
+companyEmail: contato@minhaempresa.com.br
+companyAddress: Rua Exemplo, 123 - Bairro
+companyCity: São Paulo
+companyState: SP
+companyCEP: 01000-000
+heroBackground: ""
+clients: []
+socialTitle: Empresas que confiam em nós
+socialProofActive: false
+locationTitle: Nossa Localização
+locationAddress: Rua Exemplo, 123 - Bairro - São Paulo/SP
+locationMapEmbed: ""
+ctaTitle: Precisa de ajuda agora?
+ctaText: Nossa equipe está disponível para atender você. Clique abaixo e fale conosco pelo WhatsApp!
+ctaButtonText: Chamar no WhatsApp
+ctaWhatsappMessage: Olá! Gostaria de mais informações.
+heroBadge: Carretinha para Alugar
+heroTitle: Aluguel de Carretinha
+heroTitleHighlight: em São Paulo
+heroSubtitle: Carretinhas e reboques para transporte de motos, carros e cargas. Diária, semanal ou mensal. Documentação em dia.
+heroCtaText: Falar no WhatsApp
+heroCtaSecondaryText: Ver modelos
+heroWhatsappMessage: Olá! Preciso alugar uma carretinha. Vocês atendem aqui?
+servicesTitle: Nossas Carretinhas
+servicesSubtitle: Transporte quando você precisa
+aboutTitle: Referência em Aluguel de Carretinha
+aboutSubtitle: Transporte seguro
+aboutText: Locamos carretinhas e reboques para transporte de motos, carros, quadriciclos e cargas. Diversos modelos disponíveis. Documentação regularizada. Atendemos toda a região.
+aboutStats:
+  - number: 12+
+    label: Anos de experiência
+  - number: 3000+
+    label: Locações realizadas
+  - number: 24h
+    label: Reservas online
+featuredServices:
+  - aluguel-de-carretinha
+  - aluguel-carretinha-moto
+  - aluguel-de-reboque
+  - aluguel-carretinha-utilitaria
+  - aluguel-reboque-jetski
+  - aluguel-carretinha-bicicleta
+  - aluguel-reboque-coberto
+activeTemplateId: aluguel-carretinha
